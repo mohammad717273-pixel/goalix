@@ -1,0 +1,23 @@
+# Python
+pycache/
+*.pyc
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# VS Code
+.vscode/

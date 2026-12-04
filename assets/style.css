@@ -1,0 +1,312 @@
+/*---------------------------------------------------متن ساب تایتل{app.py}----------------------------------------------*/
+.st-key-league_btn button {
+    background-color: #0ab1c798 !important; /* رنگ آبی */
+    color: white !important; /* رنگ متن */
+    border: none !important;
+    padding: 12px 24px !important;
+    border-radius: 8px !important;
+    margin-left: 165px !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2) !important;
+}
+.st-key-league_btn button:hover {
+    background-color: #00459469 !important;
+    transform: translateY(-2px) !important; /* کمی بالا آمدن */
+    box-shadow: 0 6px 8px rgba(0,0,0,0.3) !important;
+}
+/* افکت کلیک */
+.st-key-league_btn button:active {
+    transform: translateY(0) !important;
+}
+
+.st-key-league_btn2 button {
+    background-color: #0ac76f98 !important; /* رنگ آبی */
+    color: white !important; /* رنگ متن */
+    border: none !important;
+    padding: 12px 24px !important;
+    border-radius: 8px !important;
+    margin-left: 165px !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2) !important;
+}
+.st-key-league_btn2 button:hover {
+    background-color: #00941969 !important;
+    transform: translateY(-2px) !important; /* کمی بالا آمدن */
+    box-shadow: 0 6px 8px rgba(0,0,0,0.3) !important;
+}
+/* افکت کلیک */
+.st-key-league_btn2 button:active {
+    transform: translateY(0) !important;
+}
+
+.st-key-league_btn3 button {
+    background-color: #bac70a98 !important; /* رنگ آبی */
+    color: white !important; /* رنگ متن */
+    border: none !important;
+    padding: 12px 24px !important;
+    border-radius: 8px !important;
+    margin-left: 165px !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2) !important;
+}
+.st-key-league_btn3 button:hover {
+    background-color: #8a940069 !important;
+    transform: translateY(-2px) !important; /* کمی بالا آمدن */
+    box-shadow: 0 6px 8px rgba(0,0,0,0.3) !important;
+}
+/* افکت کلیک */
+.st-key-league_btn3 button:active {
+    transform: translateY(0) !important;
+
+}
+/*--------------------------------------------متن ساب تایتل{app.py}------------------------------------------------------*/
+
+.hero-title {
+    color: #ffffff !important; /* رنگ آبی */
+    text-align: left; 
+    font-size: 20px;
+    margin-top: -20px !important;
+    text-shadow: #00060a !important;
+    position: relative !important ;
+    left: 30px !important;
+    white-space: nowrap !important;
+}
+/*--------------------------------------------متن ساب تایتل{app.py}------------------------------------------------------*/
+.hero-subtitle {
+    color: #020000 !important; 
+    text-align: left;
+}
+
+.hero-title1 {
+    color: #000000 !important; /* رنگ آبی */
+    text-align: left; 
+    text-shadow: #00060a !important;
+    margin-top: -100px !important; /* فاصله از آیکون بالایی */
+    position: relative !important ;
+    left: 250px !important;
+}
+.hero-title2 {
+    color: #000000 !important; /* رنگ آبی */
+    text-align: left; 
+    text-shadow: #00060a !important;
+    margin-top: -100px !important; /* فاصله از آیکون بالایی */
+    position: relative !important ;
+    left: 250px !important;
+}
+
+
+/*--------------------------------------------متن ساب تایتل{app.py}------------------------------------------------------*/
+
+.hero-icon-text {
+    color: #04ffff5d !important; /* رنگ متن (مثلاً سفید) */
+    text-align: left !important; /* وسط‌چین کردن متن زیر آیکون */
+    font-size: 20px !important; /* سایز فونت */
+    margin-top: -30px !important; /* فاصله از آیکون بالایی */
+    font-weight: bold !important;
+    position: relative !important ;
+    left: 25px !important;
+
+}
+
+.hero-icon-text2 {
+    color: #04ffff5d !important; /* رنگ متن (مثلاً سفید) */
+    text-align: left !important; /* وسط‌چین کردن متن زیر آیکون */
+    font-size: 20px !important; /* سایز فونت */
+    margin-top: -30px !important; /* فاصله از آیکون بالایی */
+    font-weight: bold !important;
+    position: relative !important ;
+    left: 150px !important;
+}
+
+.hero-icon-text3 {
+    color: hsla(180, 100%, 51%, 0.365) !important; /* رنگ متن (مثلاً سفید) */
+    text-align: left !important; /* وسط‌چین کردن متن زیر آیکون */
+    font-size: 20px !important; /* سایز فونت */
+    margin-top: -30px !important; /* فاصله از آیکون بالایی */
+    font-weight: bold !important;
+    position: relative !important ;
+    left: 150px !important;
+
+}
+
+.hero-icon-text4 {
+    color: #e6ff045d !important; /* رنگ متن (مثلاً سفید) */
+    text-align: left !important; /* وسط‌چین کردن متن زیر آیکون */
+    font-size: 20px !important; /* سایز فونت */
+    margin-top: -30px !important; /* فاصله از آیکون بالایی */
+    font-weight: bold !important;
+    position: relative !important ;
+    left: 150px !important;
+
+}
+.hero-icon-text5 {
+    color: #04ff19a6 !important; /* رنگ متن (مثلاً سفید) */
+    text-align: center !important; /* وسط‌چین کردن متن زیر آیکون */
+    font-size: 18px !important; /* سایز فونت */
+    margin-top: -30px !important; /* فاصله از آیکون بالایی */
+    font-weight: bold !important;
+    position: relative !important ;
+    right: 16px !important;
+    white-space: nowrap !important;
+}   
+.hero-icon-text6 {
+    color: #ff0404ab !important; /* رنگ متن (مثلاً سفید) */
+    text-align: center !important; /* وسط‌چین کردن متن زیر آیکون */
+    font-size: 18px !important; /* سایز فونت */
+    margin-top: -30px !important; /* فاصله از آیکون بالایی */
+    font-weight: bold !important;
+    position: relative !important ;
+    left: 90px !important;
+    white-space: nowrap !important;
+}   
+/*---------------------------------------------------فرم کانتیرنتر{app.py}----------------------------------------------*/
+.st-key-my-hero-box {
+    background-color:rgba(12, 35, 65, 0.65) !important;  /* پس زمینه سفید با شفافیت 85 درصد */
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat:no-repeat !important ;
+    width: 100%;
+    max-width: 1100px;
+    margin-left: 0px;
+    min-height: 500px ;
+    margin-top: 50px;
+    padding: 20px;
+    overflow: hidden ;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(80,180,255,0.18); /* سایه ملایم برای زیبایی */
+    backdrop-filter: blur(15px); /* افکت شیشه‌ای */
+}
+/*---------------------------------------------------فرم کانتیرنتر{app.py}----------------------------------------------*/
+
+
+.st-key-captcha_input {
+    padding: 10px 15px; /* فاصله داخلی برای دیده شدن بهتر */
+    background-color: rgba(235, 234, 234, 0) !important; /* پس‌زمینه روشن */
+    border-radius: 10px;
+    border: 2px solid #1f77b4 !important; /* حاشیه آبی رنگ برای جلب توجه */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-top: 15px; /* فاصله از تصویر کپچا */
+    margin-bottom: 15px;
+}
+/*---------------------------------------------------فرم کانتیرنتر{app.py}----------------------------------------------*/
+
+
+.st-key-my-hero-box1 {
+    background-image: url("https://i.imgur.com/vTdA3tu.png") !important; /* پس زمینه سفید با شفافیت 85 درصد */
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat:no-repeat !important ;
+    width: 100%;
+    max-width: 100px;
+    min-height:100px ;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* سایه ملایم برای زیبایی */
+    backdrop-filter: blur(5px); /* افکت شیشه‌ای */
+}
+/*---------------------------------------------------فرم کانتیرنتر{pages/authr.py}----------------------------------------------*/
+
+.st-key-my-hero-box2 {
+    background-color: rgba(3, 101, 182, 0.479) !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat:no-repeat !important ;
+    width: 100%;
+    max-width: 1100px;
+    min-height:500px ;
+    margin-top: 50px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* سایه ملایم برای زیبایی */
+    backdrop-filter: blur(10px); /* افکت شیشه‌ای */
+}
+/*------------------------------------------------image2[app.py]---------------------------------------------------------- */
+.st-key-my-hero-box3 {
+    background-color: rgba(72, 3, 182, 0.479) !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat:no-repeat !important ;
+    width: 100%;
+    max-width: 1100px;
+    min-height:500px ;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* سایه ملایم برای زیبایی */
+    backdrop-filter: blur(10px); /* افکت شیشه‌ای */
+}
+/*------------------------------------------------image3[app.py]---------------------------------------------------------- */
+.st-key-my-hero-box4 {
+    background-image: url("https://i.imgur.com/rCDlTDP.png") !important; /* پس زمینه سفید با شفافیت 85 درصد */
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat:no-repeat !important ;
+    width: 100%;
+    max-width: 100px;
+    margin-left: 25px;
+    min-height:100px ;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* سایه ملایم برای زیبایی */
+    backdrop-filter: blur(5px); /* افکت شیشه‌ای */
+}
+/*------------------------------------------------image4[app.py]---------------------------------------------------------- */
+.st-key-my-hero-box5 {
+    background-image: url("https://i.imgur.com/iRinSHF.png") !important; /* پس زمینه سفید با شفافیت 85 درصد */
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat:no-repeat !important ;
+    width: 100%;
+    max-width: 100px;
+    margin-left: 25px;
+    min-height:100px ;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* سایه ملایم برای زیبایی */
+    backdrop-filter: blur(5px); /* افکت شیشه‌ای */
+}
+/*------------------------------------------------header---------------------------------------------------------- */
+
+.hero-icon-text9 {
+    color: #f7f7f75d !important ; /* رنگ متن (مثلاً سفید) */
+    text-align: center !important; /* وسط‌چین کردن متن زیر آیکون */
+    font-size: 20px !important; /* سایز فونت */
+    margin-top: 1px !important; /* فاصله از آیکون بالایی */
+    font-weight: bold !important
+}
+
+.st-key-my-hero-box6 {
+    background-color:rgba(247, 70, 0, 0.103) !important;  /* پس زمینه سفید با شفافیت 85 درصد */
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat:no-repeat !important ;
+    width: 100%;
+    max-width: 350px;
+    margin-left: 0px;
+    min-height: 50px ;
+    margin-top: 50px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(12, 219, 5, 0.1); /* سایه ملایم برای زیبایی */
+    backdrop-filter: blur(15px); /* افکت شیشه‌ای */
+}
+/*------------------------------------------------header---------------------------------------------------------- */
+
+.st-key-my-hero-box7 {
+    background-color: rgba(54, 10, 216, 0.288)  !important; /* پس زمینه سفید با شفافیت 85 درصد */
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat:no-repeat !important ;
+    width: 100%;
+    max-width: 700px;
+    min-height:100px ;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* سایه ملایم برای زیبایی */
+    backdrop-filter: blur(5px); /* افکت شیشه‌ای */
+}
