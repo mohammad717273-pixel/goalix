@@ -6,11 +6,13 @@ import plotly.graph_objects as go
 from streamlit_marquee import streamlit_marquee as nor
 from football_api import read_data
 import pandas as pd
+from database import create_db
 #-------------------------------------فانکشن های عکس بک گراند و تنظیمات کانفیگ صفحه----------------------------------------------------------
 
 
 
 st.set_page_config(page_title='صفحه اصلی',page_icon='📊',layout='wide')
+create_db()
 @st.dialog("هشدار")
 def welcome_popup():
     st.markdown("""

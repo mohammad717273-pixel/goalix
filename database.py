@@ -1,42 +1,62 @@
-import sqlite3 as sq
-name='accounting.db'
+import os
+import psycopg2
+
 
 def connect_db():
- return sq.connect(name)
+    database_url = os.getenv("DATABASE_URL")
+
+    if not database_url:
+        raise RuntimeError("DATABASE_URL تنظیم نشده است.")
+
+    return psycopg2.connect(database_url)
+
 
 def create_db():
- conn = connect_db()
- conn.execute("""
-      CREATE TABLE IF NOT EXISTS users(
-      id INTEGER PRIMARY KEY AUTOINCREMENT,
-       username TEXT UNIQUE NOT NULL,
-        email TEXT UNIQUE NOT NULL,
-         password TEXT NOT NULL )
- """)
+    conn = connect_db()
 
- conn.commit()
- conn.close()
+    try:
+        cursor = conn.cursor()
+
+        cursor.execute("""
+            CREATE TABLE IF NOT EXISTS users (
+                id BIGSERIAL PRIMARY KEY,
+                username TEXT UNIQUE NOT NULL,
+                email TEXT UNIQUE NOT NULL,
+                password TEXT NOT NULL
+            )
+        """)
+
+        conn.commit()
+        cursor.close()
+
+    finally:
+        conn.close()
+
 
 def delete_user(user_id):
-    """حذف کاربر با آیدی مشخص و ریست کردن شمارنده آیدی"""
+    conn = connect_db()
+
     try:
-        conn = connect_db() 
         cursor = conn.cursor()
-        
-        cursor.execute("DELETE FROM users WHERE id = ?", (user_id,))
-        
-        cursor.execute("DELETE FROM sqlite_sequence WHERE name='users'")
-        
+
+        cursor.execute(
+            "DELETE FROM users WHERE id = %s",
+            (user_id,)
+        )
+
+        deleted = cursor.rowcount
+
         conn.commit()
-        conn.close()
-        return True, "کاربر با موفقیت حذف شد."
-        
+        cursor.close()
+
+        if deleted:
+            return True, "کاربر با موفقیت حذف شد."
+
+        return False, "کاربر پیدا نشد."
+
     except Exception as e:
+        conn.rollback()
         return False, f"خطا در حذف: {e}"
 
-
-
-with sq.connect(name) as conn:
-    conn.execute("DELETE FROM remember_tokens")
-
-print("تمام توکن‌ها حذف شدند!")
+    finally:
+         conn.close()
