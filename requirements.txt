@@ -1,0 +1,11 @@
+streamlit
+plotly
+streamlit-marquee
+pandas
+streamlit-persist-session
+streamlit-cookies-controller
+captcha
+requests
+Pillow
+psycopg2-binary
+python-dotenv
