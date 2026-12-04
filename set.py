@@ -1,18 +1,30 @@
+from database import connect_db
+
 def check_username(username):
-    import sqlite3
-    conn = sqlite3.connect('accounting.db')
-    cursor = conn.cursor()
-    cursor.execute("SELECT * FROM users WHERE username = ?", (username,))
-    user = cursor.fetchone()
-    conn.close()
-    return True if user else False
+    conn = connect_db()
+    try:
+        cursor = conn.cursor()
+        cursor.execute(
+            "SELECT * FROM users WHERE username = %s",
+            (username,)
+        )
+        user = cursor.fetchone()
+        cursor.close()
+        return user is not None
+    finally:
+        conn.close()
+
 
 def check_username2(email):
-    import sqlite3
-    conn = sqlite3.connect('accounting.db')
-    cursor = conn.cursor()
-    cursor.execute("SELECT * FROM users WHERE email = ?", (email,))
-    user = cursor.fetchone()
-    conn.close()
-    return True if user else False
-
+    conn = connect_db()
+    try:
+        cursor = conn.cursor()
+        cursor.execute(
+            "SELECT * FROM users WHERE email = %s",
+            (email,)
+        )
+        user = cursor.fetchone()
+        cursor.close()
+        return user is not None
+    finally:
+        conn.close()
