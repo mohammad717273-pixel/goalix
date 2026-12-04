@@ -282,7 +282,7 @@ with tab2:
              elif not email or not username or not password1 or not password2:
                  st.error(' لطفا  همه  فیلد  هارو  پر   کنید')
              elif not email.endswith('@gmail.com'):
-               st.error('لطفا فرمت جیمیل دریست وارد کنید')
+               st.error('لطفا فرمت جیمیل درست وارد کنید')
              elif not username.isascii() or not username.isalnum() or not password1.isascii() or not password1.isalnum() or not password2.isascii() or not password2.isalnum() :
                  st.error('نام کاربری و رمز عبور فقط  بايد شامل حروف انگلیسی باشد')
              elif len(password1)<=8:
