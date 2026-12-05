@@ -23,7 +23,6 @@ def bak(bin_file):
         return base64.b64encode(data).decode()
     
 bok=bak('sort.jpg')
-di=bak('test.jpg')
 page_bg_img = f"""
 <style>
 [data-testid="stAppViewContainer"] {{
