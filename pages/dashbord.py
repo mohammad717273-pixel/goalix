@@ -5,8 +5,8 @@ import streamlit_persist_session
 #-----------------------------------------------------------------------------------
 st.set_page_config(page_title='goalix',page_icon='📊',layout='wide')
 if not st.session_state.get("user"):
-    st.switch_page("pages/authr.py")
-    st.stop()
+   st.switch_page("pages/authr.py")
+   st.stop()
 
 
 
@@ -23,6 +23,7 @@ def bak(bin_file):
         return base64.b64encode(data).decode()
     
 bok=bak('sort.jpg')
+di=bak('test.jpg')
 page_bg_img = f"""
 <style>
 [data-testid="stAppViewContainer"] {{
@@ -38,7 +39,10 @@ page_bg_img = f"""
 }}
 </style>
 """
-st.markdown(page_bg_img, unsafe_allow_html=True)
-st.info("در این بخش کارگران درحال کار هستن")
-if st.button('مزاحم کارگران نشوید'):
-    st.switch_page("app.py")
+vol,vol2,vol3=st.columns([1,1,1])
+with vol2:
+    st.image('ter.png')
+    st.markdown(page_bg_img, unsafe_allow_html=True)
+    st.warning("در این بخش کارگران درحال کار هستن")
+    if st.button('مزاحم کارگران نشوید'):
+        st.switch_page('app.py')
